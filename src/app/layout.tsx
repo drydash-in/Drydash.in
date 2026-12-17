@@ -6,6 +6,7 @@ import Footer from '@/components/common/footer'
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import BottomBlur from "@/components/common/bottomBlur";
+import FloatingPhone from "@/components/common/floatingPhone";
 import { ReactLenis } from "@/lib/lenis"
 import { Toaster } from 'sonner';
 
@@ -203,6 +204,7 @@ export default function RootLayout({
           <Navbar />
           {children}
           <BottomBlur />
+          <FloatingPhone />
           <Footer />
           <Toaster />
         </ReactLenis>
